@@ -1,0 +1,127 @@
+{
+  entities: {
+    users: {
+        1: {
+            id: 1,
+            username: "sav",
+            email: "sav@yahoo.com"
+        },
+        2: {
+            id: 2,
+            username: "itsme,
+            email: "itsme@gmail.com"
+        },
+        3: {
+            id: 3,
+            username: "HEYguys",
+            email: "HEEEYYY@yahoo.com"
+        }
+    },
+    blogs: {
+        1: {
+            id: 1,
+            user_id: 1,
+            title: "My Blog",
+            handle: "/my-blog",
+            follows: [2],
+        },
+        2: {
+            id: 2,
+            user_id: 2,
+            title: "Pizza",
+            handle: "/pizza",
+            follows: [1],
+        },
+        3: {
+            id: 3,
+            user_id: 3,
+            title: "Bloggin",
+            handle: "/bloggin",
+            follows: [1],
+        }
+    },
+    posts: {
+        1: {
+            id: 1,
+            blog_id: 2,
+            author_id: 2,
+            text_title: "What's up guys?",
+            text_body: "I made a post!",
+            post_status: "Posted",
+            post_type: "Text",
+            publish_date: 2019-07-22T17:14:46.701Z,
+            posts_tags: [1],
+            likes: [1],
+            reblogs: [3],
+        },
+        2: {
+            id: 2,
+            blog_id: 1,
+            author_id: 1,
+            photo_url: "https://www.example.com/",
+            photo_caption: "It's a photo!",
+            post_status: "Scheduled",
+            post_type: "Photo",
+            posts_tags: [1, 2],
+            likes: [],
+            reblogs: [],
+        },
+        3: {
+            id: 3,
+            blog_id: 3,
+            author_id: 3,
+            quote_body: "Do not take life too seriously. You will never get out of it alive.",
+            quote_source: "Elbert Hubbard",
+            post_status: "Posted",
+            post_type: "Quote",
+            publish_date: 2019-07-22T17:14:51.701Z,
+            posts_tags: [1, 3],
+            likes: [1, 2],
+            reblogs: [1, 2],
+        },
+    },
+    replies: {
+        1: {
+            id: 1,
+            user_id: 1,
+            post_id: 3,
+            body: "Same.",
+        },
+        2: {
+            id: 2,
+            user_id: 1,
+            post_id: 2,
+            body: "That's a beautiful photo.",
+        },
+        3: {
+            id: 3,
+            user_id: 3,
+            post_id: 1,
+            body: "Great post!",
+        },
+    },
+    tags: {
+        1: {
+            id: 1,
+            name: "Posts",
+        },
+        2: {
+            id: 2,
+            name: "Photos",
+        },
+        3: {
+            id: 3,
+            name: "Quotes",
+        },
+    },
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username and/or password"],
+    username: ["Username is already taken"],
+    password: ["Password must be at least 6 characters"],
+  },
+  session: { currentUserId: 2 }
+}
