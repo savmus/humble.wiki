@@ -31,21 +31,12 @@
 | id                | integer   | not null, primary key          |
 | blog_id           | integer   | not null, foreign key, indexed |
 | author_id         | integer   | not null, foreign key, indexed |
-| text_title        | string    |                                |
-| photo_url         | string    |                                |
-| photo_caption     | text      |                                |
-| quote_body        | text      |                                |
-| quote_source      | string    |                                |
-| link_url          | string    |                                |
-| link_title        | string    |                                |
-| link_summary      | text      |                                |
-| link_description  | text      |                                |
-| chat_title        | string    |                                |
-| chat_body         | text      |                                |
-| audio_link        | string    |                                |
-| audio_description | text      |                                |
-| video_embed_code  | string    |                                |
-| reblog_post_id    | integer   |                                |
+| title             | string    |                                |
+| url               | string    |                                |
+| caption           | string    |                                |
+| summary           | text      |                                |
+| description       | text      |                                |
+| reblog_post_id    | integer   | foreign key, indexed           |
 | post_status       | string    |                                |
 | post_type         | string    |                                |
 | publish_date      | datetime  | not null                       |
@@ -55,6 +46,8 @@
 * blog_id references blogs
 * index on author_id
 * author_id references users
+* index on reblog_post_id
+* reblog_post_id references reblogs
 
 ### follows
 | Name       | Data Type | Details                        |
