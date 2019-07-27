@@ -47,7 +47,7 @@
 * index on author_id
 * author_id references users
 * index on reblog_post_id
-* reblog_post_id references reblogs
+* reblog_post_id references post_reblogs
 
 ### follows
 | Name       | Data Type | Details                        |
