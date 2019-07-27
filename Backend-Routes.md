@@ -19,10 +19,10 @@
 * DELETE /api/blogs/:id -delete blog
 
 ### posts
-* POST /api/posts -create new post
-* GET /api/posts -returns list of posts
-* PATCH /api/posts/:id -update post
-* DELETE /api/posts/:id -delete post
+* POST /api/blogs/:id/posts -create new post
+* GET /api/blogs/:id/posts -returns list of posts
+* PATCH /api/blogs/:id/posts/:id -update post
+* DELETE /api/blogs/:id/posts/:id -delete post
 
 ### follows
 * POST /api/blogs/:id/follows -create new follow
