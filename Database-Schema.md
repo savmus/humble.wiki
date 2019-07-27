@@ -36,7 +36,6 @@
 | caption           | string    |                                |
 | summary           | text      |                                |
 | description       | text      |                                |
-| reblog_post_id    | integer   | foreign key, indexed           |
 | post_status       | string    |                                |
 | post_type         | string    |                                |
 | publish_date      | datetime  | not null                       |
@@ -46,8 +45,6 @@
 * blog_id references blogs
 * index on author_id
 * author_id references users
-* index on reblog_post_id
-* reblog_post_id references posts
 
 ### follows
 | Name       | Data Type | Details                        |
