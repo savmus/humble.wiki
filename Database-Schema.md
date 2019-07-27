@@ -38,7 +38,7 @@
 | description       | text      |                                |
 | post_status       | string    |                                |
 | post_type         | string    |                                |
-| publish_date      | datetime  | not null                       |
+| publish_date      | datetime  |                                |
 | created_at        | datetime  |                                |
 | updated_at        | datetime  |                                |
 * index on blog_id
