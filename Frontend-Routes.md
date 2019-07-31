@@ -3,14 +3,11 @@ Components:
 * Root
   * App
     * NavBar
-    * SideBar
+    * Greeting
     * (main components)
-    * Footer
 
-Routes, defined under App, that render the components between SideBar and Footer:
+Routes, defined under App, that render the components under Greeting:
 
-* /
-  * Home
 * /login
   * SessionForm
 * /signup
