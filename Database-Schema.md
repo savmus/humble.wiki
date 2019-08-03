@@ -12,27 +12,14 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-### blogs
-| Name       | Data Type| Details                        |
-|------------|----------|--------------------------------|
-| id         | integer  | not null, primary key          |
-| user_id    | integer  | not null, foreign key, indexed |
-| title      | string   | not null                       |
-| handle     | string   | not null, unique, indexed      |
-| created_at | datetime |                                |
-| updated_at | datetime |                                |
-* index on user_id
-* user_id references users
-* index on handle, unique: true
-
 ### posts
 | Name              | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | id                | integer   | not null, primary key          |
-| blog_id           | integer   | not null, foreign key, indexed |
 | author_id         | integer   | not null, foreign key, indexed |
 | title             | string    |                                |
 | url               | string    |                                |
+| image_url         | string    |                                |
 | caption           | string    |                                |
 | summary           | text      |                                |
 | description       | text      |                                |
@@ -41,8 +28,6 @@
 | publish_date      | datetime  |                                |
 | created_at        | datetime  |                                |
 | updated_at        | datetime  |                                |
-* index on blog_id
-* blog_id references blogs
 * index on author_id
 * author_id references users
 
@@ -51,13 +36,10 @@
 |------------|-----------|--------------------------------|
 | id         | integer   | not null, primary key          |
 | user_id    | integer   | not null, foreign key, indexed |
-| blog_id    | integer   | not null, foreign key, indexed |
 | created_at | datetime  |                                |
 | updated_at | datetime  |                                |
 * index on user_id
 * user_id references users
-* index on blog_id
-* blog_id references blogs
 
 ### likes
 | Name       | Data Type | Details                        |
@@ -91,13 +73,13 @@
 |----------------|-----------|--------------------------------|
 | id             | integer   | not null, primary key          |
 | post_id        | integer   | not null, foreign key, indexed |
-| reblog_blog_id | integer   | not null, foreign key, indexed |
+| reblog_user_id | integer   | not null, foreign key, indexed |
 | created_at     | datetime  |                                |
 | updated_at     | datetime  |                                |
 * index on post_id
 * post_id references posts
-* index on reblog_blog_id
-* reblog_blog_id references blogs
+* index on reblog_user_id
+* reblog_user_id references users
 
 ### tags
 | Name       | Data Type | Details                   |
