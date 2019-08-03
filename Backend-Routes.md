@@ -6,23 +6,22 @@
 
 ### users
 * POST /api/users -sign up
+* GET /api/users -returns list of users
+* GET /api/users/:id -returns specific user
+* PATCH /api/users/:id -update user
+* DELETE /api/users/:id -delete user
 
 ### session
 * POST /api/session -log in
 * DELETE /api/session -log out
 
-### blogs
-* POST /api/blogs -create new blog
-* GET /api/blogs -returns list of blogs
-* GET /api/blogs/:id -returns specific blog
-* PATCH /api/blogs/:id -update blog
-* DELETE /api/blogs/:id -delete blog
-
 ### posts
-* POST /api/blogs/:id/posts -create new post
-* GET /api/blogs/:id/posts -returns list of posts
-* PATCH /api/blogs/:id/posts/:id -update post
-* DELETE /api/blogs/:id/posts/:id -delete post
+* POST /api/users/:id/posts -create new post
+* GET /api/users/:id/posts -returns list of user post
+* GET /api/posts -returns list of all posts
+* GET /api/posts/:id -returns specific post
+* PATCH /api/posts/:id -update post
+* DELETE /api/posts/:id -delete post
 
 ### follows
 * POST /api/blogs/:id/follows -create new follow
