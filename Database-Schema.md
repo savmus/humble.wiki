@@ -23,8 +23,8 @@
 | caption           | string    |                                |
 | summary           | text      |                                |
 | description       | text      |                                |
-| post_status       | string    |                                |
-| post_type         | string    |                                |
+| post_status       | string    | not null                       |
+| post_type         | string    | not null                       |
 | publish_date      | datetime  |                                |
 | created_at        | datetime  |                                |
 | updated_at        | datetime  |                                |
