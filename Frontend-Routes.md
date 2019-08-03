@@ -15,13 +15,13 @@ Routes, defined under App, that render the components under Greeting:
 * /dashboard
   * PostIndex
     * PostIndexItem
-* /:handle
+* /:user_id
   * BlogComponent
-  * PostIndex
-    * PostIndexItem
+    * PostIndex
+      * PostIndexItem
 * /new/:type
   * PostForm
-* /edit/:id
+* /edit/:type/:id
   * PostForm
 * /explore
   * PostIndex
