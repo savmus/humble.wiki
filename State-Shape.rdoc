@@ -135,7 +135,6 @@
   },
   errors: {
     session: [],
-    post: [],
   },
   session: { 
     currentUser: {
