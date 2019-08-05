@@ -1,13 +1,16 @@
 ### users
-| Name            | Data Type | Details                   |
-|-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| username        | string    | not null, unique, indexed |
-| email           | string    | not null, unique, indexed |
-| session_token   | string    | not null, unique, indexed |
-| password_digest | string    | not null                  |
-| created_at      | datetime  |                           |
-| updated_at      | datetime  |                           |
+| Name             | Data Type | Details                   |
+|------------------|-----------|---------------------------|
+| id               | integer   | not null, primary key     |
+| username         | string    | not null, unique, indexed |
+| email            | string    | not null, unique, indexed |
+| session_token    | string    | not null, unique, indexed |
+| password_digest  | string    | not null                  |
+| avatar           | string    |                           |
+| blog_title       | string    |                           |
+| blog_description | string    |                           |
+| created_at       | datetime  |                           |
+| updated_at       | datetime  |                           |
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
