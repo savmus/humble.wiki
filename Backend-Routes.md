@@ -24,8 +24,8 @@
 * DELETE /api/posts/:id -delete post
 
 ### follows
-* POST /api/blogs/:id/follows -create new follow
-* DELETE /api/blogs/:id/follows -delete follow
+* POST /api/follows -create new follow
+* DELETE /api/follows/:id -delete follow
 
 ### likes
 * POST /api/posts/:id/likes -create new like
