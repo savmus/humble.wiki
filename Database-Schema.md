@@ -35,14 +35,17 @@
 * author_id references users
 
 ### follows
-| Name       | Data Type | Details                        |
-|------------|-----------|--------------------------------|
-| id         | integer   | not null, primary key          |
-| user_id    | integer   | not null, foreign key, indexed |
-| created_at | datetime  |                                |
-| updated_at | datetime  |                                |
+| Name        | Data Type | Details                        |
+|------------ |-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, foreign key, indexed |
+| followee_id | integer   | not null, foreign key, indexed |
+| created_at  | datetime  |                                |
+| updated_at  | datetime  |                                |
 * index on user_id
 * user_id references users
+* index on followee_id
+* followee_id references users
 
 ### likes
 | Name       | Data Type | Details                        |
