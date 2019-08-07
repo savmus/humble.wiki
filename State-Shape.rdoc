@@ -24,7 +24,10 @@
             blog_description: "Cat pictures!",
             avatar: "www.example.com"
             likes: [],
-        }
+        },
+        posts: [
+           'post objects'
+        ]
     },
     posts: {
         1: {
